@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 259" width="1120" height="259" role="img" aria-label="tolgakuzu — backend development and automation">
+  <defs>
+    <linearGradient id="sky"><stop stop-color="#101228"/><stop offset=".44" stop-color="#191d56"/><stop offset="1" stop-color="#423fea"/></linearGradient>
+    <linearGradient id="layer" x2=".1" y2="1"><stop stop-color="#f4f4ff"/><stop offset="1" stop-color="#afc0ff"/></linearGradient>
+    <pattern id="mesh" width="84" height="42" patternUnits="userSpaceOnUse"><path d="M0 0 84 42M0 42 84 0" fill="none" stroke="#acbfff" opacity=".19" stroke-width="1.2"/></pattern>
+    <pattern id="marks" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.35" fill="#c8ccff"/></pattern>
+    <clipPath id="edge"><rect width="1120" height="259" rx="19"/></clipPath>
+    <path id="board" d="M-133 0 0-64 133 0 0 64Z"/>
+    <g id="chip" stroke="#16173b" stroke-width="3" stroke-linejoin="round"><path fill="#ecf2ff" d="M-25 0 0-13 25 0 0 13Z"/><path fill="#939dff" d="M-25 0v28L0 41V13Z"/><path fill="#6260ed" d="M25 0v28L0 41V13Z"/></g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1120" height="259" fill="url(#sky)"/>
+    <path d="M504 0h616v259H504" fill="url(#mesh)"/>
+    <path d="M0 0h550L420 259H0" fill="#10122b" opacity=".23"/>
+    <g fill="#d2ff5a"><circle cx="58" cy="52" r="7"/><circle cx="82" cy="52" r="7" opacity=".59"/><circle cx="106" cy="52" r="7" opacity=".27"/></g>
+    <text x="45" y="153" font-size="98" font-family="Arial,Helvetica,sans-serif" font-weight="800" letter-spacing="-5" fill="white">tolgakuzu<tspan fill="#d2ff5a" dx="8">_</tspan></text>
+    <text x="53" y="209" font-size="23" font-weight="bold" letter-spacing="2.2" fill="#d3dcff" font-family="monospace">BACKEND <tspan fill="#d2ff5a">/</tspan> AUTOMATION</text>
+    <path d="M460 255h120l74-147H534Z" fill="url(#marks)" opacity=".35"/>
+    <g stroke="#caff66" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-dasharray="6 5">
+      <path d="m517 105 116 58 112-56M796 178 680 236 560 176M1000 110l140 70M942 83l118-59M899 159l121 61 100-50"/>
+    </g>
+    <g transform="translate(844 168)" stroke="#121431" stroke-width="4" stroke-linejoin="round">
+      <path d="M-133 0v21L0 85l133-64V0" fill="#363cbc"/>
+      <use href="#board" fill="#706bff"/>
+      <path d="M0 64v21"/>
+      <path d="m24 61 33-16" stroke="#dde6ff"/>
+      <path d="m-133-38v21L0 47l133-64v-21" fill="#7f94fb"/>
+      <use href="#board" y="-38" fill="url(#layer)"/>
+      <path d="M0 26v21"/>
+      <path d="m-133-80v21L0 5l133-64v-21" fill="#8eb736"/>
+      <use href="#board" y="-80" fill="#d2ff5a"/>
+      <path d="M0-16V5"/>
+      <path d="m-65-84 51 29 77-42" fill="none" stroke-width="14"/>
+      <path d="m-110-56 6 3m6 3 6 3m6 3 6 3" stroke="#e3ffa7"/>
+    </g>
+    <use href="#chip" transform="translate(640 57) scale(.91)"/>
+    <use href="#chip" transform="translate(1023 144) scale(1.1)"/>
+    <use href="#chip" transform="translate(694 187) scale(.67)"/>
+    <g fill="#d2ff5a"><circle cx="633" cy="163" r="6"/><circle cx="1020" cy="220" r="6"/><circle cx="1060" cy="24" r="6"/></g>
+    <path stroke="white" stroke-width="3" d="M726 36h27m-13-13v26m294 58h22m-11-11v22M749 234h16m-8-8v16"/>
+  </g>
+</svg>
